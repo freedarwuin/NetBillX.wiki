@@ -14,6 +14,11 @@ Secara otomatis PHPNuxBill akan menambahkan pelanggan tersebut ke Mikrotik, dan 
 
 Dengan berkembangnya Payment Gateway dan mudahnya registrasi, maka sekarang Voucher hanya menjadi alternatif, Pelanggan bisa membeli langsung paket internet melalui payment gateway di PHPNuxBill.
 
+# Login Template
+
+[Mikrotik Login Template](https://github.com/hotspotbilling/phpnuxbill-mikrotik-login-template)
+
+
 # Topology
 
 ![topologiPhpNuxBill](https://github.com/hotspotbilling/phpnuxbill/assets/811955/fedc826d-b904-4118-92ea-4af92a254e61)
