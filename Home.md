@@ -30,6 +30,7 @@ clone this repository or download zip or release
 4. Open web and run installation
 5. set [cronjob](https://github.com/hotspotbilling/phpnuxbill/wiki/Cron-Jobs) or scheduller for **system/cron.php**
 6. make **config.php** unwriteable (chmod 644)
+7. Now go to [[Getting-Started]]
 
 ### Composer install
 
@@ -65,6 +66,7 @@ composer create-project hotspotbilling/phpnuxbill phpnuxbill
 6. Open web and run installation
 7. set [cronjob](https://github.com/hotspotbilling/phpnuxbill/wiki/Cron-Jobs) or scheduller for **system/cron.php**
 8. make **config.php** unwriteable (chmod 644)
+9. Now go to [[Getting-Started]]
 
 ### Docker installation
 
@@ -88,3 +90,6 @@ Customer need to register at PHPNuxBill, so you need to add link on Mikrotik Log
 ```
 
 `?nux-mac=$(mac-esc)&nux-ip=$(ip)` this will help user to auto login from User Dashboard
+
+
+
