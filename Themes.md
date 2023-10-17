@@ -30,3 +30,6 @@ it will change to
 
 **{$_c}** are config variable, key values from table **tbl_appconfig**
 
+## Theme Modification
+
+if you just want to change some default theme, just copy the file to **ui/ui_custom**, then edit it
