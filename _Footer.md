@@ -1,0 +1,1 @@
+[Community Support](https://t.me/phpnuxbill) | [Paid Support](https://t.me/ibnux)
