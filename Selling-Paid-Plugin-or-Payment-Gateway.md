@@ -1,4 +1,6 @@
-You can sell Plugin or Payment gateway at [codecanyon.net](https://author.envato.com)
+You can sell Plugin or Payment gateway at [Envato](https://author.envato.com)
+
+Users can search from [codecanyon.net](https://codecanyon.net/category/php-scripts?term=phpnuxbill)
 
 Make your item title like this:   
 **Phpnuxbill Plugin** Ticket Support
@@ -15,3 +17,12 @@ Example structure for plugin.zip
 - help.txt
 - license.txt
 ```
+Example structure for paymentgateway.zip
+```
+- paymentgateway/
+- changelog.txt
+- help.txt
+- license.txt
+```
+
+all the files inside folder **plugin** or **paymentgateway** will be move to PhpNuxBill system 
