@@ -3,8 +3,8 @@ You can sell Plugin or Payment gateway at [Envato](https://author.envato.com)
 Users can search from [codecanyon.net](https://codecanyon.net/category/php-scripts?term=phpnuxbill)
 
 Make your item title like this:   
-**Phpnuxbill Plugin** Ticket Support
-**Phpnuxbill Payment Gateway** Paypal
+**Phpnuxbill Plugin** _Ticket Support_   
+**Phpnuxbill Payment Gateway** _Paypal_
 
 PhpNuxBill will detect **Phpnuxbill** then **Plugin** or **Payment Gateway**
 
