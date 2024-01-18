@@ -14,15 +14,18 @@ Example structure for plugin.zip
 ```
 - plugin/
 - changelog.txt
-- help.txt
+- install.txt
 - license.txt
 ```
 Example structure for paymentgateway.zip
 ```
 - paymentgateway/
 - changelog.txt
-- help.txt
+- install.txt
 - license.txt
 ```
+
+`install.txt` instruction to install manually   
+`license.txt` is your license for the plugin
 
 all the files inside folder **plugin** or **paymentgateway** will be move to PhpNuxBill system 
