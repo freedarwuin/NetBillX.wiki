@@ -81,6 +81,10 @@ For all categories, remove the “file” directive and add the “sql” one. T
 authorize {
     .....
     sql
+    expiration
+    quotalimit
+    accessperiod
+    uptimelimit
     ....
 }
 
@@ -156,6 +160,15 @@ sqlcounter quotalimit {
     reset = never
 
     $INCLUDE ${modconfdir}/sql/counter/${dialect}/${.:instance}.conf
+}
+
+sqlcounter uptimelimit {
+    counter_name = 'Max-All-Session-Time'
+    check_name = 'Max-All-Session'
+    sql_module_instance = sql
+    key = 'User-Name'
+    reset = never
+    query = "SELECT SUM(AcctSessionTime) FROM radacct WHERE UserName='%{${key}}'"
 }
 ```
 
