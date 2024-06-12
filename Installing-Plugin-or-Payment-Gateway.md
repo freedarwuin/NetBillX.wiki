@@ -2,6 +2,8 @@ You can sell Plugin by yourself
 
 Your zip file must have **plugin** and or **paymentgateway** and or **theme** and or **device** folder
 
+[Example Repository](https://github.com/hotspotbilling/Plugin-Example)
+
 Example structure for plugin.zip
 ```
 ├── plugin/
