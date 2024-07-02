@@ -245,3 +245,9 @@ $radius_user        = 'phpnuxbill';
 $radius_pass        = 'phpnuxbill';
 $radius_name        = 'phpnuxbill';
 ```
+
+## Log Radius on Mikrotik
+
+```
+/system logging add topics=radius,debug action=memory
+```
