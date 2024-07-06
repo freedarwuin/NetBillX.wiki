@@ -1,4 +1,6 @@
-Freeradius REST API is configuration to make Freeradius talk to PHPNuxBill via HTTP Connection, configuration is simple more simple
+Freeradius REST API is configuration to make Freeradius talk to PHPNuxBill via HTTP Connection, configuration is simple more simple.
+
+For now is only support PAP Autentication, i am still working with CHAP
 
 # Installing freeradius
 
