@@ -26,7 +26,7 @@ client myRouterB {
 }
 ```
 
-edit clients.conf
+Create rest Configuration
 
 ```bash
 nano /etc/freeradius/3.0/mods-enabled/rest
