@@ -1,4 +1,6 @@
-Freeradius REST API is configuration to make Freeradius talk to PHPNuxBill via HTTP Connection, configuration is simple more simple.
+Freeradius REST API is configuration to make Freeradius talk to PHPNuxBill via HTTP Connection, configuration is more simple.
+
+With Freeradius REST, it will use current PHPNuxBill Core, and you don't need IP Public for Mikrotik.
 
 For now is only support PAP Autentication, i am still working with CHAP
 
