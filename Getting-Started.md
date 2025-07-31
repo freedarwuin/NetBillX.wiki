@@ -1,4 +1,4 @@
-After PHPNuxBill Installed, and your Mikrotik setup for Hotspot
+After NetBillX Installed, and your Mikrotik setup for Hotspot
 
 1. Go to **Settings**, set any Configuration you need
 2. Go to **Network -> Routers**, and add your Mikrotik   

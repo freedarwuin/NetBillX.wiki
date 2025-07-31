@@ -1,6 +1,6 @@
 ## System Requirements
 
-Most current web servers with PHP & MySQL installed will be capable of running PHPNuxBill
+Most current web servers with PHP & MySQL installed will be capable of running NetBillX
 
 Minimum Requirements
 
@@ -25,7 +25,7 @@ clone this repository or download zip or release
 2. Rename **config.sample.php** to **config.php** and make it writeable (chmod 777)
 3. make writeable folder **ui/cache/** and **ui/compiled**
 4. Open web and run installation
-5. set [cronjob](https://github.com/hotspotbilling/phpnuxbill/wiki/Cron-Jobs) or scheduller for **system/cron.php**
+5. set [cronjob](https://github.com/freedarwuin/NetBillX/wiki/Cron-Jobs) or scheduller for **system/cron.php**
 6. make **config.php** unwriteable (chmod 644)
 7. Now go to [[Getting-Started]]
 
@@ -44,71 +44,71 @@ sudo yum install composer
 install on curent directory
 
 ```bash
-composer create-project hotspotbilling/phpnuxbill .
+composer create-project freedarwuin/NetBillX .
 ```
 
 install on new directory
 
 ```bash
-composer create-project hotspotbilling/phpnuxbill phpnuxbill
+composer create-project freedarwuin/NetBillX NetBillX
 ```
 
 ### Manual Installation
 
-1. Download project from [Master Branch](https://github.com/hotspotbilling/phpnuxbill/archive/refs/heads/master.zip) or from [Release](https://github.com/hotspotbilling/phpnuxbill/releases)
+1. Download project from [Master Branch](https://github.com/freedarwuin/NetBillX/archive/refs/heads/master.zip) or from [Release](https://github.com/freedarwuin/NetBillX/releases)
 2. unzip and upload it to server
 3. Rename **pages_template** to **pages**
 4. Rename **config.sample.php** to **config.php** and make it writeable (chmod 777)
 5. make writeable folder **ui/cache/** and **ui/compiled**
 6. Open web and run installation
-7. set [cronjob](https://github.com/hotspotbilling/phpnuxbill/wiki/Cron-Jobs) or scheduller for **system/cron.php**
+7. set [cronjob](https://github.com/freedarwuin/NetBillX/wiki/Cron-Jobs) or scheduller for **system/cron.php**
 8. make **config.php** unwriteable (chmod 644)
 9. Now go to [[Getting-Started]]
 
 ### Docker installation
 
-Download PHPNuxBill installation, extract to folder you want to use,    
+Download NetBillX installation, extract to folder you want to use,    
 
 you can use Docker Compose, rename **docker-compose.example.yml** to **docker-compose.yml**, edit according your configuration, 
 
 ### or do it manually
 
-Open Terminal go to PHPNuxBill folder and run this command inside phpnuxbill folder.    
+Open Terminal go to NetBillX folder and run this command inside NetBillX folder.    
 Change port `8880` according to your need.
 
 ```bash
-docker run -d -p 8880:80 --name PHPNuxBill -v "$PWD":/var/www/html php:8.2-apache
+docker run -d -p 8880:80 --name NetBillX -v "$PWD":/var/www/html php:8.2-apache
 ```
 
 Install PHP Extension
 
 ```bash
-docker exec PHPNuxBill apt-get update
-docker exec PHPNuxBill apt-get install -y --fix-missing apt-utils gnupg cron
-docker exec PHPNuxBill echo "deb http://httpredir.debian.org/debian bookworm all" >> /etc/apt/sources.list
-docker exec PHPNuxBill echo "deb-src http://httpredir.debian.org/debian bookworm all" >> /etc/apt/sources.list
-docker exec PHPNuxBill apt-get update
-docker exec PHPNuxBill apt-get install -y zlib1g-dev libzip-dev \
+docker exec NetBillX apt-get update
+docker exec NetBillX apt-get install -y --fix-missing apt-utils gnupg cron
+docker exec NetBillX echo "deb http://httpredir.debian.org/debian bookworm all" >> /etc/apt/sources.list
+docker exec NetBillX echo "deb-src http://httpredir.debian.org/debian bookworm all" >> /etc/apt/sources.list
+docker exec NetBillX apt-get update
+docker exec NetBillX apt-get install -y zlib1g-dev libzip-dev \
     libpng-dev libjpeg-dev libgif-dev libwebp-dev \
     libfreetype6-dev libjpeg62-turbo-dev libxpm-dev
-docker exec PHPNuxBill docker-php-ext-configure gd --enable-gd \
+docker exec NetBillX docker-php-ext-configure gd --enable-gd \
     --with-webp --with-jpeg \
     --with-xpm --with-freetype
-docker exec PHPNuxBill docker-php-ext-install json
-docker exec PHPNuxBill docker-php-ext-install gd
-docker exec PHPNuxBill docker-php-ext-install curl
-docker exec PHPNuxBill docker-php-ext-install xml
-docker exec PHPNuxBill docker-php-ext-install mbstring
-docker exec PHPNuxBill docker-php-ext-install pdo
-docker exec PHPNuxBill docker-php-ext-install pdo_mysql
-docker exec PHPNuxBill docker-php-ext-install zip
-docker exec PHPNuxBill service apache2 reload
+docker exec NetBillX docker-php-ext-install json
+docker exec NetBillX docker-php-ext-install gd
+docker exec NetBillX docker-php-ext-install curl
+docker exec NetBillX docker-php-ext-install xml
+docker exec NetBillX docker-php-ext-install mbstring
+docker exec NetBillX docker-php-ext-install pdo
+docker exec NetBillX docker-php-ext-install pdo_mysql
+docker exec NetBillX docker-php-ext-install zip
+docker exec NetBillX service apache2 reload
 ```
 
 Setup Cron
 
 ```bash
-cat <<EOF | docker exec --interactive PHPNuxBill sh
+cat <<EOF | docker exec --interactive NetBillX sh
 crontab -l | { cat; echo "0 * * * * cd /var/www/html/system && php cron.php"; } | crontab -
 crontab -l | { cat; echo "0 7 * * * cd /var/www/html/system && php cron_reminder.php"; } | crontab -
 EOF
@@ -126,7 +126,7 @@ or git pull if you use git clone
 
 ## Login Page Mikrotik
 
-Customer need to register at PHPNuxBill, so you need to add link on Mikrotik Login page, just add anywhere this link on Mikrotik Login page, this link, change domain to your server IP or Domain.
+Customer need to register at NetBillX, so you need to add link on Mikrotik Login page, just add anywhere this link on Mikrotik Login page, this link, change domain to your server IP or Domain.
 
 
 ```html

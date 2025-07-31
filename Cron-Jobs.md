@@ -1,34 +1,34 @@
-# EXPIRED AND AUTO RENEWAL
-Cronjob will execute expired customer, this is important
+# VENCIDO Y RENOVACIÓN AUTOMÁTICA
+Cronjob ejecutará el cliente expirado, esto es importante
 
 
 
-Run
+Correr
 
 ```bash
 crontab -e
 ```
 
-this will run every 4 hours
+Esto se ejecutará cada 4 horas
 
 ```bash
-0 */4 * * * cd /path/to/phpnuxbill/system/ && php -f cron.php
+0 */4 * * * cd /path/to/NetBillX/system/ && php -f cron.php
 ```
 
-if you create hourly voucher, maybe you need to run every 5 minutes
+Si creas un cupón por hora, tal vez necesites que se ejecute cada 5 minutos.
 
 ```bash
-*/5 * * * * cd /path/to/phpnuxbill/system && php -f cron.php
+*/5 * * * * cd /path/to/NetBillX/system && php -f cron.php
 ```
 
-another example [crontab.guru](https://crontab.guru/examples.html)
+otro ejemplo [crontab.guru](https://crontab.guru/examples.html)
 
-i dont know about windows, maybe using Scheduller, just search google
+No sé sobre Windows, tal vez use Scheduller, solo busque en Google
 
-# REMINDER
+# RECORDATORIO
 
-This will send reminder for user every 7 AM
+Esto enviará un recordatorio al usuario cada 7 a. m.
 
 ```bash
-0 7 * * * cd /path/to/phpnuxbill/system && php -f cron_reminder.php
+0 7 * * * cd /path/to/NetBillX/system && php -f cron_reminder.php
 ```

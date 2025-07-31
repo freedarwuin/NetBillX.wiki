@@ -9,7 +9,7 @@ And put the interface in system/paymentgateway/ui/**paymentGatewayName**.tpl
 The filename will be the start of php function  
 only one PHP inside folder paymentgateway
 
-Sample code for [xendit](https://github.com/hotspotbilling/phpnuxbill-xendit)
+Sample code for [xendit](https://github.com/freedarwuin/NetBillX-xendit)
 
 ```php
 

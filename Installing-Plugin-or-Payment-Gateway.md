@@ -2,7 +2,7 @@ You can sell Plugin by yourself
 
 Your zip file must have **plugin** and or **paymentgateway** and or **theme** and or **device** folder
 
-[Example Repository](https://github.com/hotspotbilling/Plugin-Example)
+[Example Repository](https://github.com/freedarwuin/Plugin-Example)
 
 Example structure for plugin.zip
 ```
@@ -71,4 +71,4 @@ Example structure for fullpackage.zip
 `install.txt` instruction to install manually   
 `license.txt` is your license for the plugin
 
-all the files inside folder **plugin** and or **paymentgateway** and or **device** will be move to PhpNuxBill system, and theme will be move to ui/themes
+all the files inside folder **plugin** and or **paymentgateway** and or **device** will be move to NetBillX system, and theme will be move to ui/themes

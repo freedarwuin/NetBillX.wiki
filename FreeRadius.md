@@ -1,5 +1,5 @@
 
-PhpNuxBill Support Radius , but with limited feature
+NetBillX Support Radius , but with limited feature
 
 FreeRADIUS is a modular, high performance free RADIUS suite developed and distributed under the GNU General Public License, version 2, and is free for download and use.
 
@@ -53,10 +53,10 @@ sql {
     # Connection info:
     server = "localhost"
     port = 3306
-    login = "phpnuxbill"
-    password = "phpnuxbill"
+    login = "NetBillX"
+    password = "NetBillX"
     # Database table configuration for everything except Oracle
-    radius_db = "phpnuxbill"
+    radius_db = "NetBillX"
 }
 read_clients = yes
 client_table = "nas"
@@ -225,16 +225,16 @@ system freeradius restart
 service radiusd restart
 ```
 
-## Integrate with PHPNuxBill
+## Integrate with NetBillX
 
 Open config.php change freeradius Credentials
 
 ```
 // Database Radius
 $radius_host        = 'localhost';
-$radius_user        = 'phpnuxbill';
-$radius_pass        = 'phpnuxbill';
-$radius_name        = 'phpnuxbill';
+$radius_user        = 'NetBillX';
+$radius_pass        = 'NetBillX';
+$radius_name        = 'NetBillX';
 ```
 
 ## Log Radius on Mikrotik

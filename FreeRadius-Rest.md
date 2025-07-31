@@ -1,6 +1,6 @@
-Freeradius REST API is configuration to make Freeradius talk to PHPNuxBill via HTTP Connection, configuration is more simple.
+Freeradius REST API is configuration to make Freeradius talk to NetBillX via HTTP Connection, configuration is more simple.
 
-With Freeradius REST, it will use current PHPNuxBill Core, and you don't need IP Public for Mikrotik.
+With Freeradius REST, it will use current NetBillX Core, and you don't need IP Public for Mikrotik.
 
 For now is only support PAP Autentication, i am still working with CHAP
 
@@ -36,7 +36,7 @@ Create rest Configuration
 nano /etc/freeradius/3.0/mods-enabled/rest
 ```
 
-use this configuration, change `phpnuxbill.domain` with your domain
+use this configuration, change `NetBillX.domain` with your domain
 
 ```bash
 rest {
@@ -47,7 +47,7 @@ rest {
         check_cert = no
         check_cert_cn = no
     }
-	connect_uri = "https://phpnuxbill.domain/radius.php"
+	connect_uri = "https://NetBillX.domain/radius.php"
 
 	authenticate {
 		uri = "${..connect_uri}?action=authenticate"
@@ -213,4 +213,4 @@ then try to login
 
 make timeout to 3000, it will show any error from freeradius when login
 
-<img width="385" alt="Tangkapan Layar 2024-07-04 pukul 14 48 28" src="https://github.com/hotspotbilling/phpnuxbill/assets/811955/61f51286-1c93-4845-b9d3-bf769899cf95">
+<img width="385" alt="Tangkapan Layar 2024-07-04 pukul 14 48 28" src="https://github.com/freedarwuin/NetBillX/assets/811955/61f51286-1c93-4845-b9d3-bf769899cf95">

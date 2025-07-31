@@ -1,6 +1,6 @@
-PHPNuxBill Support Themes Modification
+NetBillX Support Themes Modification
 
-PHPNuxBill using [Smarty](https://www.smarty.net/) for Interface.   
+NetBillX using [Smarty](https://www.smarty.net/) for Interface.   
 Themes saved at **ui/themes**
 
 Folder name use underscore for space, example **ui/themes/my_theme** it will show as **My Theme**
