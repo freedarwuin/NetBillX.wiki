@@ -16,7 +16,7 @@ Dengan berkembangnya Payment Gateway dan mudahnya registrasi, maka sekarang Vouc
 
 # Voucher
 
-![Voucher_after_print](https://github.com/freedarwuin/NetBillX/assets/811955/8099cbf0-e41e-485d-bfe3-0078a851ddb0)
+![Voucher_after_print](https://github.com/hotspotbilling/phpnuxbill/assets/811955/8099cbf0-e41e-485d-bfe3-0078a851ddb0)
 
 # Login Template
 
