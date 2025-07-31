@@ -25,10 +25,10 @@ Dengan berkembangnya Payment Gateway dan mudahnya registrasi, maka sekarang Vouc
 
 # Topology
 
-![topologiNetBillX](https://github.com/freedarwuin/NetBillX/assets/811955/fedc826d-b904-4118-92ea-4af92a254e61)
+![topologiNetBillX](https://github.com/hotspotbilling/phpnuxbill/assets/811955/fedc826d-b904-4118-92ea-4af92a254e61)
 
 # Flow chart
 
-![NetBillX-flowchart](https://github.com/freedarwuin/NetBillX/assets/811955/5cb875a1-10e9-4925-8bbe-a06d186e4813)
+![NetBillX-flowchart](https://github.com/hotspotbilling/phpnuxbill/assets/811955/5cb875a1-10e9-4925-8bbe-a06d186e4813)
 
 
