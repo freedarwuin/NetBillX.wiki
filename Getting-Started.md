@@ -1,14 +1,15 @@
-After NetBillX Installed, and your Mikrotik setup for Hotspot
+Después de instalar NetBillX y tener configurado tu MikroTik para Hotspot:
 
-1. Go to **Settings**, set any Configuration you need
-2. Go to **Network -> Routers**, and add your Mikrotik   
-if you use Radius, Go to **Network -> Radius NAS**, and add your Mikrotik
-3. Go to IP Pool and start Add IP Pool, for Expired Pool or PPPOE pool, Hotspot not using Pool
-4. Go to **Services -> Bandwith Plans** and start add New Plan for Customer
-5. Go to **Services -> Hotspot Plans** and start add New Plan for Customer
-6. Go to **Services -> PPPOE Plans** and start add New Plan for Customer
-7. Go to **Services -> Balance Plans** and start add New Plan for Customer
-8. Go to **Prepaid -> Prepaid Vouchers** and start Create Vouchers
-9. Start Selling Hotspots
+1. Ve a **Settings** y ajusta las configuraciones necesarias según tu operación.
+2. Ve a **Network -> Routers** y agrega tu MikroTik.  
+   Si utilizas Radius, ve a **Network -> Radius NAS** y agrega tu MikroTik.
+3. Ve a **IP Pool** y crea los Pools de IP necesarios (para Pool de Expirados o Pool PPPOE; Hotspot no utiliza Pool).
+4. Ve a **Services -> Bandwidth Plans** y crea nuevos planes de ancho de banda para tus clientes.
+5. Ve a **Services -> Hotspot Plans** y crea nuevos planes para clientes Hotspot.
+6. Ve a **Services -> PPPOE Plans** y crea nuevos planes para clientes PPPOE.
+7. Ve a **Services -> Balance Plans** y crea planes de saldo para clientes.
+8. Ve a **Prepaid -> Prepaid Vouchers** y comienza a generar vouchers.
+9. Inicia la comercialización de servicios Hotspot.
 
-For PPPOE, you can make Fixed Password for user, just change the **PPPOE Password** in Customr Profile, everytime Customer change their password, it will not change the PPPOE Password.
+Para PPPOE, puedes definir una contraseña fija para el usuario modificando el campo **PPPOE Password** en el perfil del cliente.  
+Cuando el cliente cambie su contraseña desde el sistema, esto no modificará la contraseña PPPOE configurada.
