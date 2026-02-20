@@ -1,38 +1,38 @@
-## System Requirements
+## Requisitos del Sistema
 
-Most current web servers with PHP & MySQL installed will be capable of running NetBillX
+La mayoría de los servidores web actuales con PHP y MySQL instalados pueden ejecutar NetBillX sin inconvenientes.
 
-Minimum Requirements
+Requisitos mínimos
 
-- Linux or Windows OS
-- PHP Version 7.4 or above
-- Both PDO & MySQLi Support
-- GD2 Image Library
-- CURL support
-- MySQL Version 4.1.x and above
+- Linux o Windows OS
+- PHP versión 7.4 o superior
+- Soporte para PDO y MySQLi
+- Librería de imágenes GD2
+- Soporte CURL
+- MySQL versión 4.1.x o superior
 
-can be Installed in Raspberry Pi Device.
+Puede instalarse en dispositivos Raspberry Pi.
 
-The problem with windows is hard to set cronjob, better Linux
+El problema con Windows es que es más difícil configurar el cronjob, es mejor Linux.
 
-## Installation
+## Instalación
 
-### Git Clone
+### Clonación con Git
 
-clone this repository or download zip or release
+clona este repositorio o descarga el zip o release
 
-1. Rename **pages_template** to **pages**
-2. Rename **config.sample.php** to **config.php** and make it writeable (chmod 777)
-3. make writeable folder **ui/cache/** and **ui/compiled**
-4. Open web and run installation
-5. set [cronjob](https://github.com/freedarwuin/NetBillX/wiki/Cron-Jobs) or scheduller for **system/cron.php**
-6. make **config.php** unwriteable (chmod 644)
-7. Now go to [[Getting-Started]]
+1. Renombra **pages_template** a **pages**
+2. Renombra **config.sample.php** a **config.php** y hazlo escribible (chmod 777)
+3. Da permisos de escritura a las carpetas **ui/cache/** y **ui/compiled**
+4. Abre el navegador y ejecuta la instalación
+5. Configura el [cronjob](https://github.com/freedarwuin/NetBillX/wiki/Cron-Jobs) o programador para **system/cron.php**
+6. Haz **config.php** no escribible (chmod 644)
+7. Ahora ve a [[Getting-Started]]
 
-### Composer install
+### Instalación con Composer
 
-Go to directory you want to install
-Install Composer in your system
+Ve al directorio donde deseas instalar
+Instala Composer en tu sistema
 
 ```bash
 # Debian/Ubuntu
@@ -41,46 +41,46 @@ sudo apt install composer
 sudo yum install composer
 ```
 
-install on curent directory
+instalar en el directorio actual
 
 ```bash
 composer create-project freedarwuin/NetBillX .
 ```
 
-install on new directory
+instalar en un nuevo directorio
 
 ```bash
 composer create-project freedarwuin/NetBillX NetBillX
 ```
 
-### Manual Installation
+### Instalación Manual
 
-1. Download project from [Master Branch](https://github.com/freedarwuin/NetBillX/archive/refs/heads/master.zip) or from [Release](https://github.com/freedarwuin/NetBillX/releases)
-2. unzip and upload it to server
-3. Rename **pages_template** to **pages**
-4. Rename **config.sample.php** to **config.php** and make it writeable (chmod 777)
-5. make writeable folder **ui/cache/** and **ui/compiled**
-6. Open web and run installation
-7. set [cronjob](https://github.com/freedarwuin/NetBillX/wiki/Cron-Jobs) or scheduller for **system/cron.php**
-8. make **config.php** unwriteable (chmod 644)
-9. Now go to [[Getting-Started]]
+1. Descarga el proyecto desde [Master Branch](https://github.com/freedarwuin/NetBillX/archive/refs/heads/master.zip) o desde [Release](https://github.com/freedarwuin/NetBillX/releases)
+2. Descomprime y súbelo al servidor
+3. Renombra **pages_template** a **pages**
+4. Renombra **config.sample.php** a **config.php** y hazlo escribible (chmod 777)
+5. Da permisos de escritura a las carpetas **ui/cache/** y **ui/compiled**
+6. Abre el navegador y ejecuta la instalación
+7. Configura el [cronjob](https://github.com/freedarwuin/NetBillX/wiki/Cron-Jobs) o programador para **system/cron.php**
+8. Haz **config.php** no escribible (chmod 644)
+9. Ahora ve a [[Getting-Started]]
 
-### Docker installation
+### Instalación con Docker
 
-Download NetBillX installation, extract to folder you want to use,    
+Descarga NetBillX, extrae en la carpeta que deseas usar.
 
-you can use Docker Compose, rename **docker-compose.example.yml** to **docker-compose.yml**, edit according your configuration, 
+Puedes usar Docker Compose, renombra **docker-compose.example.yml** a **docker-compose.yml**, edita según tu configuración.
 
-### or do it manually
+### o hacerlo manualmente
 
-Open Terminal go to NetBillX folder and run this command inside NetBillX folder.    
-Change port `8880` according to your need.
+Abre la terminal, ve a la carpeta de NetBillX y ejecuta este comando dentro de la carpeta.  
+Cambia el puerto `8880` según tu necesidad.
 
 ```bash
 docker run -d -p 8880:80 --name NetBillX -v "$PWD":/var/www/html php:8.2-apache
 ```
 
-Install PHP Extension
+Instalar extensiones PHP
 
 ```bash
 docker exec NetBillX apt-get update
@@ -105,7 +105,7 @@ docker exec NetBillX docker-php-ext-install zip
 docker exec NetBillX service apache2 reload
 ```
 
-Setup Cron
+Configurar Cron
 
 ```bash
 cat <<EOF | docker exec --interactive NetBillX sh
@@ -114,28 +114,24 @@ crontab -l | { cat; echo "0 7 * * * cd /var/www/html/system && php cron_reminder
 EOF
 ```
 
-For connecting to mysql in your host, use `host.docker.internal` for Mysql Host 
+Para conectar con MySQL en tu host, usa `host.docker.internal` como Mysql Host
 
-## UPGRADE
+## ACTUALIZACIÓN
 
-for old version, below Version 6, backup **system/config.php**, delete all file except folder **pages**, upload all new files, put **config.php** in root folder (not in system folder), got to folder **/install** and run Update.
+para versiones antiguas, menores a la versión 6, respalda **system/config.php**, elimina todos los archivos excepto la carpeta **pages**, sube todos los archivos nuevos, coloca **config.php** en la carpeta raíz (no en la carpeta system), ve a la carpeta **/install** y ejecuta Update.
 
-for version 6 above, just replace all files, using filezilla can choose overwrite if different file size or time.
+para versión 6 en adelante, solo reemplaza todos los archivos, usando filezilla puedes elegir sobrescribir si el tamaño o la fecha del archivo es diferente.
 
-or git pull if you use git clone
+o ejecuta git pull si usaste git clone
 
-## Login Page Mikrotik
+## Página de Login MikroTik
 
-Customer need to register at NetBillX, so you need to add link on Mikrotik Login page, just add anywhere this link on Mikrotik Login page, this link, change domain to your server IP or Domain.
-
+El cliente necesita registrarse en NetBillX, por lo tanto debes agregar un enlace en la página de Login de MikroTik, simplemente agrega este enlace en cualquier parte del Login de MikroTik, cambia el dominio por la IP o dominio de tu servidor.
 
 ```html
 <a href="http://domain/?nux-mac=$(mac-esc)&nux-ip=$(ip)&nux-router=1" class="btn btn-block btn-success">Register<a>
 ```
 
-`?nux-mac=$(mac-esc)&nux-ip=$(ip)&nux-router=1` this will help user to auto login from User Dashboard
+`?nux-mac=$(mac-esc)&nux-ip=$(ip)&nux-router=1` ayudará al usuario a iniciar sesión automáticamente desde el Panel de Usuario.
 
-**nux-router** is Optional, See mikrotik ID in Networks -> Routers, it will make Customer show only Package for that Router/Location
-
-
-
+**net-router** es opcional, revisa el ID del MikroTik en Networks -> Routers, esto hará que el cliente solo vea los planes disponibles para ese Router/Ubicación.
